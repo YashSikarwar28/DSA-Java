@@ -1,1 +1,2 @@
-
+Some good level questions of sliding window uses the concept of Deque maintaning a min and max queue and inserting value accordingly.
+Apart from that the basic sliding window we use 2 pointers and shrink and expand accordingly.
